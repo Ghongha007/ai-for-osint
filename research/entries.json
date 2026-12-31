@@ -1896,5 +1896,18 @@
   "last_activity": "2026-10",
   "checked": "2026-11-16",
   "limit": "Quoted finding: AI is good at generating leads, much less capable of establishing publishable evidence."
+ },
+ {
+  "category": "Transcription and speech",
+  "name": "Panawe",
+  "url": "https://panawe.com/en/for/journalists",
+  "what": "Hosted transcription for interviews and calls; upload a recording and get speaker labels and timestamps to check quotes against the audio.",
+  "type": "freemium",
+  "runs": "cloud",
+  "maintainer": "Panawe",
+  "status": "active",
+  "last_activity": "2026-12",
+  "checked": "2026-12-31",
+  "limit": "Recordings are uploaded to a third-party cloud service; weigh that for sensitive sources."
  }
 ]
