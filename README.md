@@ -2,7 +2,7 @@
 
 AI tools, models and agent tooling that open-source investigators and journalists use, with the limits written next to each one.
 
-**146 entries. Every link was opened on 2026-11-16.** The same entries are on [Hugging Face as a dataset](https://huggingface.co/datasets/Ghongha007/ai-for-osint) you can filter or load in code.
+**147 entries. Every link was opened on 2026-11-16.** The same entries are on [Hugging Face as a dataset](https://huggingface.co/datasets/Ghongha007/ai-for-osint) you can filter or load in code.
 
 Most AI tool lists tell you what a tool promises. This one also tells you two things that matter more in an investigation: **where your material goes** when you use the tool, and **what is known about how it fails**.
 
@@ -25,7 +25,7 @@ Face-recognition services that identify private individuals, people-search and u
 
 ## Contents
 
-- [Transcription and speech](#transcription-and-speech) (12)
+- [Transcription and speech](#transcription-and-speech) (13)
 - [Translation and languages](#translation-and-languages) (12)
 - [OCR and documents](#ocr-and-documents) (12)
 - [Searching big document sets](#searching-big-document-sets) (12)
@@ -49,6 +49,7 @@ Face-recognition services that identify private individuals, people-search and u
 | [noScribe](https://github.com/kaixxx/noScribe) | Desktop app for interview transcription with speaker identification, built on Whisper and pyannote, fully offline. | Open source | Local | Same Whisper models, so the same hallucination risk. | 2026-11 |
 | [NVIDIA Parakeet TDT v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | Fast open speech-to-text model for European languages with timestamps, an alternative to Whisper for long recordings. | Open source | Local | Model card: accuracy varies by language, accent, noise and domain; European languages only, no Indian languages. |  |
 | [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) | Open speech recognition for 1,600+ languages, for audio in languages Whisper does not cover. | Open source | Local |  | 2025-12 |
+| [Panawe](https://panawe.com/en/for/journalists) | Hosted transcription for interviews and calls; upload a recording and get speaker labels and timestamps to check quotes against the audio. | Freemium | Cloud | Recordings are uploaded to a third-party cloud service; weigh that for sensitive sources. | 2026-12 |
 | [pyannote.audio](https://github.com/pyannote/pyannote-audio) | Works out who spoke when in a recording (speaker diarisation), the basis for most open transcription tools. | Open source | Local | Models are gated: you must accept user conditions and create a Hugging Face token before first use. | 2026-11 |
 | [Whisper](https://github.com/openai/whisper) | Transcribes and translates interviews, video and audio in about 100 languages on your own machine. | Open source | Local | Careless Whisper study found roughly 1% of transcriptions contained entirely hallucinated phrases; check quotes against the audio. | 2026-08 |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Runs Whisper on a laptop CPU or phone with no Python or GPU, for offline field transcription. | Open source | Local | Same Whisper models, so the same hallucination risk. | 2026-11 |
